@@ -1,0 +1,12 @@
+[package]
+name = "score-intervals"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Exact event intervals from complete or chunked score sequences"
+license = "Apache-2.0"
+repository = "https://github.com/YuriyKrasilnikov/score-intervals"
+readme = "README.md"
+keywords = ["segmentation", "intervals", "streaming", "hysteresis"]
+categories = ["algorithms"]
+include = ["/src/**", "/tests/**", "/docs/boundaries.md", "/README.md", "/LICENSE", "/Cargo.toml"]
