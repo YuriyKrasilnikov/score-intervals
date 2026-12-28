@@ -1,0 +1,36 @@
+name: Change request
+description: Define an observable outcome and how to check it.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Current problem and impact
+      description: What goes wrong and under which conditions?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected behavior
+      description: What should the operation return or refuse?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and constraints
+      description: What must remain compatible and what is outside this change?
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: Acceptance criteria
+      description: List observable checks for success, errors and recovery.
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Examples and open questions
+      description: Include a small input, its expected result and any unresolved decisions.
